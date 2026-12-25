@@ -12,6 +12,7 @@
 </picture></p>
 
 <p align="center">
+  <a href="https://my-personal-webiste-mohamedmeqlad99s-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-visit_my_site-4ade80?style=for-the-badge&labelColor=160b3f" alt="Portfolio website"></a>
   <a href="https://www.linkedin.com/in/mohamedmeqlad/"><img src="https://img.shields.io/badge/LinkedIn-mohamedmeqlad-a78bfa?style=for-the-badge&labelColor=160b3f" alt="LinkedIn: mohamedmeqlad"></a>
   <a href="https://medium.com/@mohamedmeqlad9"><img src="https://img.shields.io/badge/Medium-%40mohamedmeqlad9-f472b6?style=for-the-badge&labelColor=160b3f" alt="Medium: @mohamedmeqlad9"></a>
   <a href="https://x.com/mohamedmeqlad99"><img src="https://img.shields.io/badge/X-%40mohamedmeqlad99-67e8f9?style=for-the-badge&labelColor=160b3f" alt="X: @mohamedmeqlad99"></a>
@@ -159,7 +160,7 @@ All posts are on [Medium](https://medium.com/@mohamedmeqlad9).
 
 ### 📡 Say hello
 
-If you're hiring for data engineering, I'd like to hear from you on [LinkedIn](https://www.linkedin.com/in/mohamedmeqlad/) or by [email](mailto:mohamedmeqlad9@gmail.com). I also post on [Medium](https://medium.com/@mohamedmeqlad9) and [X](https://x.com/mohamedmeqlad99).
+If you're hiring for data engineering, I'd like to hear from you on [LinkedIn](https://www.linkedin.com/in/mohamedmeqlad/) or by [email](mailto:mohamedmeqlad9@gmail.com). I also post on [Medium](https://medium.com/@mohamedmeqlad9) and [X](https://x.com/mohamedmeqlad99). Everything here is also on my [portfolio site](https://my-personal-webiste-mohamedmeqlad99s-projects.vercel.app).
 
 <p><picture>
   <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/footer-small.svg#still">
